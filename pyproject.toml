@@ -1,7 +1,7 @@
 [project]
 name = "smart-home-rl"
 version = "0.1.0"
-description = "RL energy optimization simulation."
+description = "Interactive simulation of smart home energy management using Markov Decision Processes"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
